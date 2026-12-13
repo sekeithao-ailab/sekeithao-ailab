@@ -27,9 +27,3 @@ A plain-language, mobile-first medication lookup tool built from a product brief
 **[Retro Threads Vinyl](https://github.com/sekeithao-ailab/RetroThreadsVinyl)**
 A responsive t-shirt storefront with a cart and checkout. [Live demo](https://retro-threads-vinyl-sekeithaosborne.replit.app).
 `HTML` `CSS` `JavaScript`
-
-## How I work
-
-- **Start with the job, then automate it.** Each project begins with a specific task someone is doing by hand.
-- **Keep a person in the loop.** AI output is scored, logged and routed to review when confidence is low.
-- **Say what's real.** Every README here states what works, what is simulated and what is not built yet.
