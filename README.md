@@ -20,6 +20,10 @@ An ad-supported AI chat app. Free access to paid models, with a sponsored messag
 
 ### AI skills
 
+**[AI QA Support Scorer](https://github.com/sekeithao-ailab/ai-qa-support-scorer)**
+A Claude skill that scores every closed support conversation against a seven-criterion weighted rubric and writes a rationale for each rating. One essential criterion, SOP accuracy, zeroes the score when guidance contradicts the approved procedure. Runs read-only, redacts personal information, tracks promises that fall due after a conversation closes, and outputs a nightly CSV and summary for coaching.
+`Claude skill` `LLM evaluation` `Rubric design`
+
 **[Support SOP / KB Article Writer](https://github.com/sekeithao-ailab/support-kb-article-writer)**
 A Claude skill that turns a support ticket, chat, meeting notes or video walkthrough into one searchable Q&A-style SOP or help article. It strips personal information before drafting, writes the title as the question people search for, and refuses to invent a procedure or an escalation path that the team has not confirmed.
 `Claude skill` `Prompt design` `Knowledge management`
