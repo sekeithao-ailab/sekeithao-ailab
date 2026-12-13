@@ -6,6 +6,10 @@ AI operations and automation projects: AI agents that do real work, the workflow
 
 ### AI agents and automation
 
+**[Content Engine](https://github.com/sekeithao-ailab/content-engine)**
+A multi-agent content system on Claude Code that I run weekly. Five research agents work in parallel across X, Instagram, TikTok, YouTube and the web, a curator tracks which formats are working, and the output is validated by code before I see it. I pick the topic; a script writer produces the beat sheet; four writers turn the finished episode into 54 drafts. Brand rules are enforced by a hook, not by memory, and every paid run asks first.
+`Claude Code` `Multi-agent` `Python` `Bash` `Apify` `YouTube Data API`
+
 **[HeyJordy CX Engine](https://github.com/sekeithao-ailab/JordyCX_Engine)**
 A multi-tenant customer support platform. An AI agent replies to customer conversations using the conversation history, and a workflow builder automates the routine steps with five trigger types. Includes outbound webhooks with signing secrets and a delivery log, channel setup, analytics with CSV export, Stripe subscriptions and role-based admin.
 `TypeScript` `React` `Express` `PostgreSQL` `OpenAI API` `Stripe`
