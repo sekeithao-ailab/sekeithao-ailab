@@ -18,6 +18,12 @@ A pre-onboarding diagnostic that scores a student's reading comprehension, fluen
 An ad-supported AI chat app. Free access to paid models, with a sponsored message shown while each response generates. Includes weighted ad rotation, a daily usage limit enforced before the model is called, saved history with search, and a usage dashboard.
 `TypeScript` `React` `Express` `PostgreSQL` `OpenAI API`
 
+### AI skills
+
+**[Support SOP / KB Article Writer](https://github.com/sekeithao-ailab/support-kb-article-writer)**
+A Claude skill that turns a support ticket, chat, meeting notes or video walkthrough into one searchable Q&A-style SOP or help article. It strips personal information before drafting, writes the title as the question people search for, and refuses to invent a procedure or an escalation path that the team has not confirmed.
+`Claude skill` `Prompt design` `Knowledge management`
+
 ### Tools
 
 **[Medication Lookup](https://github.com/sekeithao-ailab/MedicationLookup)**
