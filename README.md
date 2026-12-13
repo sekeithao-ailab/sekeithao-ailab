@@ -24,6 +24,10 @@ An ad-supported AI chat app. Free access to paid models, with a sponsored messag
 
 ### AI skills
 
+**[Website Check](https://github.com/sekeithao-ailab/website-check)**
+A Claude skill that audits a business website the way a conversion specialist would, then builds the fixes. Python scripts run the measurable checks (search, AI search, agent usability, accessibility basics), a written 16-point rubric scores conversion, and the skill produces three ready-to-test experiments, an `llms.txt` with Markdown page twins, and a client report. Its rules forbid invented proof and put the owner's constraints above the audit.
+`Claude skill` `Python` `Accessibility` `AI search`
+
 **[AI QA Support Scorer](https://github.com/sekeithao-ailab/ai-qa-support-scorer)**
 A Claude skill that scores every closed support conversation against a seven-criterion weighted rubric and writes a rationale for each rating. One essential criterion, SOP accuracy, zeroes the score when guidance contradicts the approved procedure. Runs read-only, redacts personal information, tracks promises that fall due after a conversation closes, and outputs a nightly CSV and summary for coaching.
 `Claude skill` `LLM evaluation` `Rubric design`
